@@ -1,0 +1,11 @@
+streamlit>=1.28.0
+torch>=2.0.0
+torchvision>=0.15.0
+Pillow>=10.0.0
+numpy>=1.24.0,<2.0.0
+transformers>=4.0.0,<4.40.0
+opencv-python-headless>=4.8.0
+grad-cam>=1.4.8
+librosa>=0.10.0
+soundfile>=0.12.1
+facenet-pytorch>=2.5.3

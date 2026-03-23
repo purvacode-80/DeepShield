@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pt
+*.pth
+*.h5
+*.ckpt
+dataset/
+Fake/
+Real/
+*.log
+error_trace.txt
